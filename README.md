@@ -24,34 +24,21 @@ Arrays, functions, pointers, structures, unions, file handling, and storage clas
 | **Dhanusri S** | Ticket Booking, Cancellation and Fare Calculation |
 | **Pavithra L** | Report Generation and Main Menu |
 
-## Project Files
-- `Full_Bus_Railway_Reservation.c` – Complete integrated program
-- `Member_1_Passenger_Management.c` – Passenger module
-- `Member_2_Seat_Management.c` – Seat module
-- `Member_3_Reservation_Management.c` – Booking and cancellation module
-- `Member_4_Fare_Report.c` – Fare and report module
+Project Files
 
-## How to Compile and Run
+Member_1_Passenger_Management.c – Passenger module
+Member_2_Seat_Management.c – Seat management module
+Member_3_Reservation_Management.c – Ticket booking and cancellation module
+Member_4_Fare_Report.c – Complete project program, including the main menu and all integrated functions
+How to Compile and Run in Dev-C++
+Open Dev-C++.
+Open the file Member_4_Fare_Report.c.
+Make sure the file is saved with the .c extension.
+Select Execute → Compile & Run (or click the Compile & Run button).
+Dev-C++ will compile the C program. If compilation is successful, the program will run.
+If any compilation errors appear, correct them and select Compile & Run again.
 
-Compile the complete integrated program using GCC:
-
-```bash
-gcc Full_Bus_Railway_Reservation.c -o reservation
-```
-
-Run on Windows:
-
-```bash
-reservation.exe
-```
-
-Run on Linux/macOS:
-
-```bash
-./reservation
-```
-
-**Note:** Compile only `Full_Bus_Railway_Reservation.c` for the integrated application. The four member files are separate module files. The current program uses sample fare rates and stores passenger and seat information only during the running session; booking and cancellation logs are saved in text files.
+Note: Member_4_Fare_Report.c is the complete program code. Open, compile, and run this file in Dev-C++ to execute the project.
 
 ## Conclusion
 This project demonstrates the practical use of C programming concepts to manage bus and railway reservations through a simple menu-driven application. It also provides team members with experience in modular programming and teamwork.
