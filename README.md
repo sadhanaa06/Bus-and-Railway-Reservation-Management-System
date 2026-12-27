@@ -26,19 +26,19 @@ Arrays, functions, pointers, structures, unions, file handling, and storage clas
 
 ## Project Files
 
-Member_1_Passenger_Management.c – Passenger module.
+Member_1:Passenger_Management.c – Passenger module.
 
-Member_2_Seat_Management.c – Seat management module.
+Member_2:Seat_Management.c – Seat management module.
 
-Member_3_Reservation_Management.c – Ticket booking and cancellation module.
+Member_3:Reservation_Management.c – Ticket booking and cancellation module.
 
-Member_4_Fare_Report.c – Complete project program, including the main menu and all integrated functions.
+Member_4:Fare_Report.c – Complete project program, including the main menu and all integrated functions.
 
 ## How to Compile and Run in Dev-C++
-   Open Dev-C++.
-   Open the file                 Member_4_Fare_Report.c.
-   Make sure the file is saved with the .c extension.
-   Select Execute → Compile & Run (or click the Compile & Run button).
+   1.Open Dev-C++.
+   2.Open the file                 ** Member_4_Fare_Report.c. **
+   3.Make sure the file is saved with the .c extension.
+   4.Select Execute → Compile & Run (or click the Compile & Run button).
 
 Dev-C++ will compile the C program. If compilation is successful, the program will run.
 If any compilation errors appear, correct them and select Compile & Run again.
