@@ -35,10 +35,10 @@ Member_3:Reservation_Management.c – Ticket booking and cancellation module.
 Member_4:Fare_Report.c – Complete project program, including the main menu and all integrated functions.
 
 ## How to Compile and Run in Dev-C++
-   1.Open Dev-C++.-
-   2.Open the file -                 Member_4_Fare_Report.c.-
-   3.Make sure the file is saved with the .c extension. -
-   4.Select Execute → Compile & Run (or click the Compile & Run button).-
+  - 1.Open Dev-C++.
+  - 2.Open the file                 Member_4_Fare_Report.c.
+  - 3.Make sure the file is saved with the .c extension. 
+  - 4.Select Execute → Compile & Run (or click the Compile & Run button).
 
 Dev-C++ will compile the C program. If compilation is successful, the program will run.
 If any compilation errors appear, correct them and select Compile & Run again.
