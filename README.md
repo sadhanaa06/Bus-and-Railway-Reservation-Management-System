@@ -24,7 +24,7 @@ Arrays, functions, pointers, structures, unions, file handling, and storage clas
 | **Dhanusri S** | Ticket Booking, Cancellation and Fare Calculation |
 | **Pavithra L** | Report Generation and Main Menu |
 
-##Project Files
+## Project Files
 
 Member_1_Passenger_Management.c – Passenger module.
 
@@ -34,7 +34,7 @@ Member_3_Reservation_Management.c – Ticket booking and cancellation module.
 
 Member_4_Fare_Report.c – Complete project program, including the main menu and all integrated functions.
 
-##How to Compile and Run in Dev-C++
+## How to Compile and Run in Dev-C++
    Open Dev-C++.
    Open the file                 Member_4_Fare_Report.c.
    Make sure the file is saved with the .c extension.
